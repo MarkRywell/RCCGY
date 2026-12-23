@@ -3,7 +3,7 @@ const orderFormUrl = "https://forms.gle/EuzW9u3TTHofTqpL9";
 const products = [
   {
     name: "RCCGY OG Shirt",
-    price: "Price TBA",
+    price: "Price ₱650",
     sizes: "S-XXL",
     description: "Everyday crew shirt for runs, meetups, and post-run hangs.",
     image: "https://res.cloudinary.com/di8bd6f96/image/upload/v1797999958/rccgy/merch/OG.png",

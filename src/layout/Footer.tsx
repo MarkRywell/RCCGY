@@ -25,7 +25,7 @@ function Footer() {
             <Link to="/about" className='text-sm md:text-base transition-all duration-200 hover:text-primary hover:scale-105 cursor-pointer origin-top-left'>About Us</Link>
             <Link to="/events" className='text-sm md:text-base transition-all duration-200 hover:text-primary hover:scale-105 cursor-pointer origin-top-left'>Events</Link>
             <Link to="/partners" className='text-sm md:text-base transition-all duration-200 hover:text-primary hover:scale-105 cursor-pointer origin-top-left'>Partners</Link>
-            <Link to="/contact" className='text-sm md:text-base transition-all duration-200 hover:text-primary hover:scale-105 cursor-pointer origin-top-left'>Contact Us</Link>
+            <Link to="/merch" className='text-sm md:text-base transition-all duration-200 hover:text-primary hover:scale-105 cursor-pointer origin-top-left'>Merch</Link>
           </div>
 
           <div className='h-full flex flex-col flex-1 gap-2 justify-start'>

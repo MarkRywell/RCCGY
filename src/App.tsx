@@ -12,7 +12,7 @@ const Home = lazy(() => import('./pages/Home'));
 const Events = lazy(() => import('./pages/Events'));
 const Partners = lazy(() => import('./pages/Partners'));
 const About = lazy(() => import('./pages/About'));
-const Contact = lazy(() => import('./pages/Contact'));
+const Merch = lazy(() => import('./pages/Merch'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 const MemberProfile = lazy(() => import('./pages/MemberProfile'));
 const MemberMe = lazy(() => import('./pages/MemberMe'));
@@ -50,7 +50,7 @@ function App() {
           <Route path="/events" element={<Events />} />
           <Route path="/partners" element={<Partners />} />
           <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/merch" element={<Merch />} />
           <Route path="/members" element={<MemberGuard><MemberDirectory /></MemberGuard>} />
           <Route path="/member/me" element={<MemberGuard><MemberMe /></MemberGuard>} />
           <Route path="/member/:slug" element={<MemberProfile />} />

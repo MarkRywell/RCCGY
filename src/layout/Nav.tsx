@@ -7,9 +7,9 @@ import api, { supabase } from '../lib/supabase'
 const NAV_LINKS = [
     { href: '/', label: 'HOME' },
     { href: '/events', label: 'EVENTS' },
+    { href: '/merch', label: 'MERCH' },
     { href: '/partners', label: 'PARTNERS' },
-    { href: '/about', label: 'ABOUT' },
-    { href: '/contact', label: 'CONTACT' }
+    { href: '/about', label: 'ABOUT' }
 ]
 
 
